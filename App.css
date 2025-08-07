@@ -1,0 +1,31 @@
+#drum-machine{
+  background-color: #222;
+  color:white;
+  padding:20px;
+  width:340px;
+  margin:50px auto;
+  border-radius:12px;
+  text-align:center;
+  font-family:sans-serif;
+}
+
+#display{
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.pad-bank{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+}
+
+.drum-pad{
+  background-color: #444;
+  border:2px solid #888;
+  padding: 20px;
+  font-size:1.2rem;
+  border-radius: 6px;
+  cursor:pointer;
+  user-select:none;
+}
